@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Artsy Together — Creative Workshops & Artistic Experiences</title>
+  <meta name="description" content="Discover creative workshops, meet like-minded people, and express your artistic self. Join 'The Artsy Together' in our cozy studio events.">
+  
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Header -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#" class="logo" id="nav-logo">The Artsy <span>Together</span></a>
+      
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">Our Story</a>
+        <a href="#workshops" class="nav-link">Workshops</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#register" class="btn btn-secondary nav-btn">Book a Seat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal-up">
+          <span class="section-tag">Creative Studio & Community</span>
+          <h1 class="hero-title">Create.<br>Connect.<br><span class="italic">Experience.</span></h1>
+          <p class="hero-desc">We craft beautiful creative workshops and artistic experiences designed to bring people together, slow down time, and awaken the creator within you.</p>
+          <div class="hero-actions">
+            <a href="#workshops" class="btn btn-primary">Explore Workshops</a>
+            <a href="#about" class="btn btn-secondary">Our Story</a>
+          </div>
+        </div>
+        
+        <div class="hero-image-side reveal-up" style="transition-delay: 0.15s;">
+          <div class="hero-image-wrapper">
+            <img src="assets/hero_workshop.png" alt="Aesthetic creative workshop table setting with art supplies and flowers" class="hero-img">
+            <div class="hero-badge">
+              <div class="hero-badge-dot"></div>
+              <span class="hero-badge-text">Next Studio Session: June 20</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-image-side reveal-up">
+          <div class="about-portrait-wrapper">
+            <img src="assets/founders_portrait.png" alt="The creators behind The Artsy Together" class="about-portrait">
+          </div>
+          <div class="about-signature-card">
+            <p class="about-signature-text">"We wanted to build a sanctuary where art isn't about perfection, but about the joy of sharing a table and creating something with your hands."</p>
+            <span class="about-founder-name">— Clara & Chloe, Founders</span>
+          </div>
+        </div>
+        
+        <div class="about-story reveal-up" style="transition-delay: 0.15s;">
+          <span class="section-tag">More than workshops</span>
+          <h2 class="section-title">A Creative Community <span class="italic">Built for Connection</span></h2>
+          <p>The Artsy Together grew from a simple dream: to bring people out of their digital bubbles and gather them around the warmth of a creative table. What started as intimate weekend gatherings has evolved into an established creative community brand.</p>
+          <p>Here, we focus on tactile crafts, mindful practices, and rich learning. Every session is designed to be gentle, conversational, and inspiring, helping you form true bonds with fellow art enthusiasts while bringing home a piece of art you feel proud of.</p>
+          
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-item-num">120+</div>
+              <div class="stat-item-label">Sessions Held</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-item-num">1.8k+</div>
+              <div class="stat-item-label">Happy Creators</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-item-num">100%</div>
+              <div class="stat-item-label">Beginner Friendly</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Workshops Section -->
+    <section class="workshops" id="workshops">
+      <div class="container">
+        <div class="text-center reveal-up" style="text-align: center; margin-bottom: 4rem;">
+          <span class="section-tag">Reserve Your Spot</span>
+          <h2 class="section-title">Upcoming Studio <span class="italic">Workshops</span></h2>
+          <p class="section-subtitle" style="margin: 0 auto;">Each workshop includes premium materials, expert guidance, and gourmet refreshments in our sunlit creative sanctuary.</p>
+        </div>
+
+        <!-- Featured Workshop -->
+        <div class="featured-workshop reveal-up">
+          <div class="featured-grid">
+            <div class="featured-image-container">
+              <img src="assets/blooming_mirror.png" alt="Aesthetic oval wall mirror decorated with dried pressed flowers" class="featured-img">
+            </div>
+            <div class="featured-content">
+              <span class="featured-badge">Featured Session</span>
+              <h3 class="featured-title">Blooming Mirror Workshop</h3>
+              <p class="featured-desc">Transform a vintage oval mirror with dried botanicals, gold leaf accents, and floral curation. Guided by our resident artists, you will design a beautiful signature mirror to light up your space.</p>
+              
+              <div class="workshop-meta">
+                <div class="meta-block">
+                  <div class="meta-block-label">Date & Time</div>
+                  <div class="meta-block-value">Sat, June 20th | 2 - 5 PM</div>
+                </div>
+                <div class="meta-block">
+                  <div class="meta-block-label">Includes</div>
+                  <div class="meta-block-value">All Materials & Tea</div>
+                </div>
+              </div>
+
+              <div class="featured-actions">
+                <div class="price-tag">$85<span>/ seat</span></div>
+                <button class="btn btn-primary register-trigger-btn" data-workshop="Blooming Mirror Workshop ($85)">Register Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Regular Workshops Grid -->
+        <div class="workshops-list">
+          <!-- Card 1 -->
+          <div class="workshop-card reveal-up" style="transition-delay: 0.1s;">
+            <div class="card-img-wrapper">
+              <img src="assets/hero_workshop.png" alt="Ceramic clay hand-building class" class="card-img">
+            </div>
+            <div class="card-content">
+              <span class="card-date">Sun, June 28th | 11 AM - 1:30 PM</span>
+              <h3 class="card-title">Clay & Conversation</h3>
+              <p class="card-desc">A tactile, hand-building workshop focusing on pinch pots, flower frogs, and ceramic incense holders. Unwind, sculpt, and share thoughts over warm loose-leaf tea.</p>
+              <div class="card-footer">
+                <div class="card-price">$75<span>/ seat</span></div>
+                <button class="btn btn-secondary card-btn register-trigger-btn" data-workshop="Clay & Conversation ($75)">Register</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="workshop-card reveal-up" style="transition-delay: 0.2s;">
+            <div class="card-img-wrapper">
+              <img src="assets/workshop_experience.png" alt="Watercolor floral painting session" class="card-img">
+            </div>
+            <div class="card-content">
+              <span class="card-date">Sat, July 11th | 3 PM - 5:30 PM</span>
+              <h3 class="card-title">Botanical Watercolors</h3>
+              <p class="card-desc">Learn the delicate art of watercolor wash, layering, and painting local flora. A meditative session focused on brush control, mixing warm palettes, and creative flow.</p>
+              <div class="card-footer">
+                <div class="card-price">$65<span>/ seat</span></div>
+                <button class="btn btn-secondary card-btn register-trigger-btn" data-workshop="Botanical Watercolors ($65)">Register</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workshop Experience Section -->
+    <section class="experience" id="experience">
+      <div class="container experience-grid">
+        <div class="experience-sticky reveal-up">
+          <span class="section-tag">Our Philosophy</span>
+          <h2 class="section-title">The Workshop <span class="italic">Experience</span></h2>
+          <p class="section-subtitle">We design our studio afternoons to be slow, intentional, and deeply fulfilling. Here is what you can look forward to.</p>
+          <a href="#workshops" class="btn btn-secondary">View Schedule</a>
+        </div>
+
+        <div class="experience-blocks">
+          <!-- Block 1 -->
+          <div class="experience-card reveal-up">
+            <div class="exp-img-wrapper">
+              <img src="assets/hero_workshop.png" alt="Artisan painting materials">
+            </div>
+            <div class="exp-content">
+              <div class="exp-num">01.</div>
+              <h3 class="exp-title">What We Create</h3>
+              <p class="exp-text">Bespoke home decor, custom ceramics, fine-line paintings, and organic floral creations that mirror your personal aesthetic. Everything you make is yours to keep, along with a custom polaroid snapshot of your afternoon.</p>
+            </div>
+          </div>
+
+          <!-- Block 2 -->
+          <div class="experience-card reveal-up">
+            <div class="exp-img-wrapper">
+              <img src="assets/workshop_experience.png" alt="People handcrafting items">
+            </div>
+            <div class="exp-content">
+              <div class="exp-num">02.</div>
+              <h3 class="exp-title">What We Learn</h3>
+              <p class="exp-text">Traditional artistic techniques translated into accessible, mindful practices. Our workshops are led by patient resident artists who guide you step-by-step. Perfect for absolute beginners and seasoned creators alike.</p>
+            </div>
+          </div>
+
+          <!-- Block 3 -->
+          <div class="experience-card reveal-up">
+            <div class="exp-img-wrapper">
+              <img src="assets/gallery_one.png" alt="Laughing community gathered around a table">
+            </div>
+            <div class="exp-content">
+              <div class="exp-num">03.</div>
+              <h3 class="exp-title">The Community</h3>
+              <p class="exp-text">A cozy, warm, and conversational atmosphere where like-minded souls gather to talk art, exchange stories, and form real bonds. We believe the connections you make are just as valuable as the art you create.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Past Events Gallery -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="reveal-up" style="margin-bottom: 3rem;">
+          <span class="section-tag">Studio Scrapbook</span>
+          <h2 class="section-title">Memories & <span class="italic">Experiences</span></h2>
+          <p class="section-subtitle">Catch a glimpse of the laughter, beautiful details, and shared tables from our past studio gatherings.</p>
+        </div>
+
+        <div class="gallery-grid reveal-up">
+          <!-- Column 1: Tall image -->
+          <div class="gallery-item g-tall">
+            <img src="assets/gallery_one.png" alt="Happy friends chatting at an art session">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">
+                <h4 class="gallery-event-title">Clay & Conversation Night</h4>
+                <p class="gallery-event-date">May 2026</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Two short images -->
+          <div class="gallery-col-double">
+            <div class="gallery-item g-short">
+              <img src="assets/gallery_two.png" alt="Aesthetic ceramic shelf display">
+              <div class="gallery-overlay">
+                <div class="gallery-caption">
+                  <h4 class="gallery-event-title">Minimalist Pottery Exhibit</h4>
+                  <p class="gallery-event-date">April 2026</p>
+                </div>
+              </div>
+            </div>
+            <div class="gallery-item g-short">
+              <img src="assets/hero_workshop.png" alt="Workshop tables with watercolor palettes">
+              <div class="gallery-overlay">
+                <div class="gallery-caption">
+                  <h4 class="gallery-event-title">Botanical Watercolor Afternoon</h4>
+                  <p class="gallery-event-date">March 2026</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3: Tall image -->
+          <div class="gallery-item g-tall">
+            <img src="assets/workshop_experience.png" alt="Hands crafting a dried flower collage">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">
+                <h4 class="gallery-event-title">Pressed Flower Glass Art</h4>
+                <p class="gallery-event-date">February 2026</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="registration" id="register">
+      <div class="container">
+        <div class="registration-card-wrapper reveal-up">
+          
+          <!-- Success Screen -->
+          <div class="success-overlay" id="success-overlay">
+            <div class="success-icon-wrapper">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="success-title">You're Registered!</h3>
+            <p class="success-text">Thank you for registering. We'll contact you shortly.</p>
+            
+            <div class="success-details">
+              <div class="success-detail-row">
+                <span class="success-detail-label">Name:</span>
+                <span class="success-detail-val" id="summary-name">Jane Doe</span>
+              </div>
+              <div class="success-detail-row">
+                <span class="success-detail-label">Workshop:</span>
+                <span class="success-detail-val" id="summary-workshop">Blooming Mirror Workshop</span>
+              </div>
+              <div class="success-detail-row">
+                <span class="success-detail-label">Studio Address:</span>
+                <span class="success-detail-val">102 Linden Ave, Suite C</span>
+              </div>
+            </div>
+            
+            <button class="btn btn-primary" id="success-done-btn">Back to Home</button>
+          </div>
+
+          <!-- Standard Form Screen -->
+          <div id="form-container">
+            <div class="registration-header">
+              <span class="section-tag">Claim Your Seat</span>
+              <h3>Join the Table</h3>
+              <p>Seats are limited to 12 creators per session to keep our gatherings cozy and conversational.</p>
+            </div>
+            
+            <div class="registration-body">
+              <form class="register-form" id="register-form" action="https://formspree.io/f/mjgdpjnp" method="POST">
+                <div class="form-group">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input type="text" id="name" name="name" class="form-input" placeholder="e.g. Jane Doe" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="e.g. jane@example.com" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" class="form-input" placeholder="e.g. +1 (555) 000-0000" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="workshop" class="form-label">Select Workshop</label>
+                  <select id="workshop" name="workshop" class="form-select" required>
+                    <option value="" disabled selected>Choose a session...</option>
+                    <option value="Blooming Mirror Workshop ($85)">Blooming Mirror Workshop (June 20) — $85</option>
+                    <option value="Clay & Conversation ($75)">Clay & Conversation (June 28) — $75</option>
+                    <option value="Botanical Watercolors ($65)">Botanical Watercolors (July 11) — $65</option>
+                  </select>
+                </div>
+
+                <div class="form-group form-group-full">
+                  <label for="message" class="form-label">Message / Notes</label>
+                  <textarea id="message" name="message" class="form-input" placeholder="e.g. Any special requests, accessibility needs, or questions..."></textarea>
+                </div>
+                
+                <div class="form-submit-container">
+                  <button type="submit" class="btn btn-primary form-btn">Secure My Spot</button>
+                  <span class="form-privacy-note"><i class="fa-solid fa-lock" style="margin-right: 5px;"></i> Safe checkout & flexible 48h cancellation</span>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+      <div class="container final-cta-content reveal-up">
+        <span class="final-cta-tag">The Artsy Together</span>
+        <h2 class="final-cta-title">Step Into Our <span class="italic">Creative Circle</span></h2>
+        <p class="final-cta-desc">Each session is an opportunity to learn something new, meet fellow creative souls, and treat yourself to a peaceful afternoon of artistic play.</p>
+        <a href="#workshops" class="btn btn-primary">Find Your Workshop</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h4>The Artsy Together</h4>
+          <p>Gathering creative souls around the warmth of the studio table. Bringing art, conversation, and community together.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#" class="social-icon-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h5 class="footer-col-title">Studio</h5>
+          <ul class="footer-links">
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#workshops">Workshops</a></li>
+            <li><a href="#experience">Philosophy</a></li>
+            <li><a href="#gallery">Scrapbook</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5 class="footer-col-title">Community</h5>
+          <ul class="footer-links">
+            <li><a href="#">Private Bookings</a></li>
+            <li><a href="#">Gift Vouchers</a></li>
+            <li><a href="#">FAQ & Policy</a></li>
+            <li><a href="#register">Register</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h5 class="footer-col-title">Newsletter</h5>
+          <p>Subscribe to get notified about new workshops, secret studio sessions, and creative inspiration.</p>
+          <form class="newsletter-form" id="newsletter-form" action="#" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+            <input type="email" class="newsletter-input" placeholder="Your email address" required aria-label="Newsletter email">
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="copyright">&copy; 2026 The Artsy Together. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
